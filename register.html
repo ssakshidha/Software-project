@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration - ArtisanConnect</title>
+    <link rel="stylesheet" href="sih.css">
+    <script src="sih.js" defer></script>
+</head>
+<body>
+
+<header>
+    <div class="logo">Artisan<span>Connect</span></div>
+    <nav>
+        <a href="sih.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="register.html">Register</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="catalog.html">My Catalog</a>
+        <a href="marketplace.html">Marketplace</a>
+    </nav>
+</header>
+
+<section class="section register-section">
+    <h1>Artisan Registration</h1>
+    <p>Create your profile to get started.</p>
+
+    <form id="registerForm" class="form-box">
+
+        <label>Full Name</label>
+        <input type="text" id="artisanName" required
+               placeholder="Enter your name">
+
+        <label>Business Name</label>
+        <input type="text" id="businessName" required
+               placeholder="Enter business name">
+
+        <label>Location</label>
+        <input type="text" id="location" required
+               placeholder="Enter your location">
+
+        <label>Preferred Language</label>
+        <select id="language">
+            <option value="English">English</option>
+            <option value="Tamil">Tamil</option>
+            <option value="Hindi">Hindi</option>
+            <option value="Telugu">Telugu</option>
+            <option value="Malayalam">Malayalam</option>
+        </select>
+
+        <button type="submit" class="btn">Register</button>
+
+        <p id="registerMessage" class="message"></p>
+    </form>
+</section>
+
+<footer>
+    <h3>ArtisanConnect</h3>
+    <p>Empowering Artisans Through Digital Innovation</p>
+</footer>
+
+</body>
+</html>
